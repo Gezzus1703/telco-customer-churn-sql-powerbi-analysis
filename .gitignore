@@ -1,0 +1,24 @@
+# Local environment files
+.env
+.env.*
+*.env
+
+# Database dumps and backups
+*.dump
+*.backup
+*.bak
+*.sql.bak
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Local working screenshots
+zdj/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
